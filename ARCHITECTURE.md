@@ -5,9 +5,6 @@ observable ownership and behavior, independent of internal module layout.
 
 > **In one sentence:** Rust owns the complete meaning of an `.mdi` document;
 > every language package is a thin interface to that implementation.
->
-> **一句話說明：** 一份 `.mdi` 文件的完整語義全部由 Rust 決定；各語言套件
-> 只是同一份 Rust 實作的薄接口。
 
 ## Authority
 
